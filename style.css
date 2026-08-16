@@ -689,15 +689,15 @@ footer {
 }
 
 .project-kayit {
-  background-image: url("assets/kayit.png");
+  background-image: url("/assets/kayit.png");
 }
 
 .project-guard {
-  background-image: url("assets/guard.png");
+  background-image: url("/assets/guard.png");
 }
 
 .project-stat {
-  background-image: url("assets/stat.png");
+  background-image: url("/assets/stat.png");
 }
 
 .project-card > * {
