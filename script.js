@@ -6,7 +6,7 @@ const translations = {
     navContact: "İletişim",
 
     heroEyebrow: "Developer • Designer • Creator",
-    heroTitle1: "Hdi birlikte bir şeyler",
+    heroTitle1: "Hadi birlikte bir şeyler",
     heroTitle2: "yapalım.",
 
     heroText:
