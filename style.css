@@ -831,3 +831,25 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 35px;
+}
+
+.contact-buttons .btn {
+  min-width: 130px;
+}
+
+@media (max-width: 600px) {
+  .contact-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-buttons .btn {
+    width: 180px;
+  }
+}
