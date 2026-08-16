@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>airsnowz — Portfolio</title>
+
+  <meta
+    name="description"
+    content="airsnowz portfolio — Discord botları, web siteleri, tasarımlar ve yaratıcı projeler."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#" class="logo">
+      airsnowz
+    </a>
+
+    <nav>
+      <a href="#projects" data-i18n="navProjects">
+        Projeler
+      </a>
+
+      <a href="#designs" data-i18n="navDesigns">
+        Tasarımlar
+      </a>
+
+      <a href="#about" data-i18n="navAbout">
+        Hakkımda
+      </a>
+
+      <a href="#contact" data-i18n="navContact">
+        İletişim
+      </a>
+    </nav>
+
+    <button
+      id="languageToggle"
+      class="language-toggle"
+      type="button"
+      aria-label="Change language"
+    >
+      EN
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+
+        <p
+          class="eyebrow"
+          data-i18n="heroEyebrow"
+        >
+          Developer • Designer • Creator
+        </p>
+
+        <h1>
+          <span data-i18n="heroTitle1">
+            Dijital projeler
+          </span>
+
+          <span data-i18n="heroTitle2">
+            üretiyorum.
+          </span>
+        </h1>
+
+        <p
+          class="hero-text"
+          data-i18n="heroText"
+        >
+          Discord botları, web siteleri, görsel tasarımlar ve airsnowz
+          adı altında geliştirdiğim yaratıcı projeler.
+        </p>
+
+        <div class="hero-buttons">
+          <a
+            href="#projects"
+            class="btn btn-primary"
+            data-i18n="viewWork"
+          >
+            Çalışmalarımı Gör
+          </a>
+
+          <a
+            href="https://github.com/airsnowz"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            GitHub
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-glow"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section
+      id="projects"
+      class="section"
+    >
+
+      <div class="section-heading">
+
+        <p data-i18n="selectedWork">
+          Öne Çıkan Çalışmalar
+        </p>
+
+        <h2 data-i18n="projectsTitle">
+          Projeler
+        </h2>
+
+      </div>
+
+      <div class="project-grid">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card">
+          <span class="project-type">
+            Discord Bot
+          </span>
+
+          <h3>
+            OX Stat
+          </h3>
+
+          <p>
+            Discord sunucularındaki mesaj, ses ve kullanıcı aktivitelerini
+            takip etmek için geliştirilmiş istatistik sistemi.
+          </p>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-card">
+          <span class="project-type">
+            Discord Bot
+          </span>
+
+          <h3>
+            Stream Bot
+          </h3>
+
+          <p>
+            Twitch ve Kick yayınlarını takip ederek Discord sunucularına
+            otomatik yayın bildirimleri gönderen sistem.
+          </p>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-card">
+          <span class="project-type">
+            Web / App
+          </span>
+
+          <h3>
+            CoachFlowAI
+          </h3>
+
+          <p>
+            Antrenör ve üyeler için ölçüm takibi, program oluşturma,
+            mesajlaşma ve yapay zekâ destekli fitness yönetim platformu.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- DESIGNS -->
+    <section
+      id="designs"
+      class="section"
+    >
+
+      <div class="section-heading">
+        <p data-i18n="creativeWork">
+          Yaratıcı Çalışmalar
+        </p>
+
+        <h2 data-i18n="designsTitle">
+          Tasarımlar
+        </h2>
+      </div>
+
+      <div class="design-grid">
+
+        <button
+          class="design-card"
+          data-image="assets/agonybanner.png"
+          type="button"
+        >
+          <img
+            src="assets/agonybanner.png"
+            alt="Agony Banner"
+          />
+
+          <div class="design-overlay">
+            <span>Banner Design</span>
+            <h3>AGONY</h3>
+          </div>
+        </button>
+
+        <button
+          class="design-card"
+          data-image="assets/angelsban.png"
+          type="button"
+        >
+          <img
+            src="assets/angelsban.png"
+            alt="Angels Banner"
+          />
+
+          <div class="design-overlay">
+            <span>Banner Design</span>
+            <h3>ANGELS</h3>
+          </div>
+        </button>
+
+        <button
+          class="design-card"
+          data-image="assets/bannertome.png"
+          type="button"
+        >
+          <img
+            src="assets/bannertome.png"
+            alt="airsnowz Banner"
+          />
+
+          <div class="design-overlay">
+            <span>Personal Design</span>
+            <h3>AIRSNOWZ</h3>
+          </div>
+        </button>
+
+        <button
+          class="design-card"
+          data-image="assets/stoa.png"
+          type="button"
+        >
+          <img
+            src="assets/stoa.png"
+            alt="Stoa Banner"
+          />
+
+          <div class="design-overlay">
+            <span>Banner Design</span>
+            <h3>STOA</h3>
+          </div>
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section
+      id="about"
+      class="section about"
+    >
+
+      <div class="section-heading">
+        <p data-i18n="whoAmI">
+          Ben Kimim?
+        </p>
+
+        <h2 data-i18n="aboutTitle">
+          Hakkımda
+        </h2>
+      </div>
+
+      <p
+        class="about-text"
+        data-i18n="aboutText"
+      >
+        Discord botları, web siteleri, arayüzler ve görsel tasarımlar
+        geliştiriyorum. Temiz, kullanışlı ve görsel olarak güçlü dijital
+        projeler üretmeye odaklanıyorum.
+      </p>
+
+      <div class="skills">
+        <span>JavaScript</span>
+        <span>Node.js</span>
+        <span>Web Development</span>
+        <span>Discord Bots</span>
+        <span>Graphic Design</span>
+        <span>Video Editing</span>
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section
+      id="contact"
+      class="section contact"
+    >
+
+      <p data-i18n="contactSmall">
+        Aklında bir proje mi var?
+      </p>
+
+      <h2 data-i18n="contactTitle">
+        Birlikte bir şeyler üretelim.
+      </h2>
+
+      <a
+        href="https://github.com/airsnowz"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary"
+        data-i18n="contactButton"
+      >
+        İletişime Geç
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div
+    class="lightbox"
+    id="lightbox"
+  >
+
+    <button
+      class="lightbox-close"
+      id="lightboxClose"
+      type="button"
+      aria-label="Close preview"
+    >
+      ×
+    </button>
+
+    <img
+      id="lightboxImage"
+      src=""
+      alt="Design Preview"
+    />
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © 2026 airsnowz. All rights reserved.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
