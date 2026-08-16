@@ -6,8 +6,8 @@ const translations = {
     navContact: "İletişim",
 
     heroEyebrow: "Developer • Designer • Creator",
-    heroTitle1: "Dijital projeler",
-    heroTitle2: "üretiyorum.",
+    heroTitle1: "Hdi birlikte bir şeyler",
+    heroTitle2: "yapalım.",
 
     heroText:
       "Discord botları, web siteleri, görsel tasarımlar ve airsnowz adı altında geliştirdiğim yaratıcı projeler.",
