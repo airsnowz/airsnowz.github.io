@@ -853,3 +853,32 @@ footer {
     width: 180px;
   }
 }
+
+.contact {
+  text-align: center;
+  padding-top: 150px;
+  padding-bottom: 150px;
+}
+
+.contact > p {
+  color: #777;
+  margin-bottom: 18px;
+}
+
+.contact h2 {
+  font-size: clamp(44px, 7vw, 90px);
+  letter-spacing: -4px;
+  margin-bottom: 38px;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 0;
+}
+
+.contact-buttons .btn {
+  min-width: 130px;
+}
