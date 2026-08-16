@@ -555,3 +555,95 @@ footer {
     right: 15px;
   }
 }
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+
+  min-height: 330px;
+
+  padding: 30px;
+
+  border: 1px solid #1f1f1f;
+  border-radius: 16px;
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  isolation: isolate;
+
+  transition: 0.3s ease;
+}
+
+.project-card::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(5, 5, 7, 0.98) 0%,
+    rgba(5, 5, 7, 0.85) 38%,
+    rgba(5, 5, 7, 0.35) 70%,
+    rgba(5, 5, 7, 0.12) 100%
+  );
+
+  z-index: -1;
+}
+
+.project-card::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.12);
+
+  z-index: -2;
+}
+
+.project-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+.project-kayit {
+  background-image: url("assets/kayit.png");
+}
+
+.project-guard {
+  background-image: url("assets/guard.png");
+}
+
+.project-stat {
+  background-image: url("assets/stat.png");
+}
+
+.project-card:hover {
+  transform: translateY(-7px) scale(1.01);
+  border-color: #444;
+}
+
+.project-card h3 {
+  font-size: 30px;
+  margin: 8px 0;
+
+  color: white;
+}
+
+.project-card p {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.project-type {
+  color: #aaa;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
