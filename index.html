@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Can'ın AIRSNOWZ adıyla geliştirdiği bot, web ve görsel tasarım çalışmalarından oluşan kişisel portföyü."
+      content="Can'ın AIRSNOWZ adıyla geliştirdiği Discord botları, web projeleri ve görsel tasarım çalışmalarından oluşan portföyü."
     />
-    <meta name="theme-color" content="#f4efe6" />
-    <title>AIRSNOWZ — Kod & Tasarım</title>
+    <meta name="theme-color" content="#050706" />
+    <title>AIRSNOWZ — Bot Developer & Designer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
@@ -23,308 +23,303 @@
   <body>
     <a class="skip-link" href="#main" data-tr="İçeriğe geç" data-en="Skip to content">İçeriğe geç</a>
 
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <div class="preloader-inner">
+        <svg class="preloader-mark" viewBox="0 0 64 64">
+          <path d="M32 5v54M8.5 18.5l47 27M8.5 45.5l47-27M32 5l-5 8M32 5l5 8M32 59l-5-8M32 59l5-8M8.5 18.5l10 1M8.5 18.5l4 9M55.5 45.5l-10-1M55.5 45.5l-4-9M8.5 45.5l10-1M8.5 45.5l4-9M55.5 18.5l-10 1M55.5 18.5l-4 9" />
+        </svg>
+        <strong>AIRSNOWZ</strong>
+        <span class="preloader-line"><i></i></span>
+        <small>LOADING</small>
+      </div>
+    </div>
+
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
     <header class="site-header" id="top">
       <div class="container header-inner">
-        <a class="brand" href="#top" aria-label="AIRSNOWZ ana sayfa">
+        <a class="brand magnetic" href="#home" aria-label="AIRSNOWZ ana sayfa">
           <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-            <path d="M32 6v52M9.5 19l45 26M9.5 45l45-26M32 6l-5 7M32 6l5 7M32 58l-5-7M32 58l5-7M9.5 19l9 1M9.5 19l3 8M54.5 45l-9-1M54.5 45l-3-8M9.5 45l9-1M9.5 45l3-8M54.5 19l-9 1M54.5 19l-3 8" />
+            <path d="M32 5v54M8.5 18.5l47 27M8.5 45.5l47-27M32 5l-5 8M32 5l5 8M32 59l-5-8M32 59l5-8M8.5 18.5l10 1M8.5 18.5l4 9M55.5 45.5l-10-1M55.5 45.5l-4-9M8.5 45.5l10-1M8.5 45.5l4-9M55.5 18.5l-10 1M55.5 18.5l-4 9" />
           </svg>
           <span>AIRSNOWZ</span>
         </a>
 
-        <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="site-nav">
-          <span></span>
-          <span></span>
-        </button>
-
         <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+          <a href="#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+          <a href="#about" data-tr="Hakkımda" data-en="About">Hakkımda</a>
           <a href="#projects" data-tr="Projeler" data-en="Projects">Projeler</a>
           <a href="#designs" data-tr="Tasarımlar" data-en="Designs">Tasarımlar</a>
-          <a href="#about" data-tr="Hakkımda" data-en="About">Hakkımda</a>
           <a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
         </nav>
 
-        <button class="language-switch" type="button" aria-label="Dili İngilizce yap">
-          <span class="lang-option is-active" data-lang-label="tr">TR</span>
-          <span aria-hidden="true">/</span>
-          <span class="lang-option" data-lang-label="en">EN</span>
-        </button>
+        <div class="header-actions">
+          <button class="language-switch magnetic" type="button" aria-label="Dili İngilizce yap">
+            <span class="lang-option is-active" data-lang-label="tr">TR</span>
+            <span aria-hidden="true">/</span>
+            <span class="lang-option" data-lang-label="en">EN</span>
+          </button>
+
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero section-pad">
-        <div class="container hero-grid">
+      <section class="hero" id="home">
+        <div class="hero-grid-lines" aria-hidden="true"></div>
+        <div class="flow-lines flow-lines-hero" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <aside class="social-rail" aria-label="Sosyal bağlantılar">
+          <a href="https://discord.gg/FxzBS76kcC" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 10c3-1.3 7-1.3 10 0 2.5 3.2 3.5 6.7 3.2 10.4-2 1.5-4 2.3-6.1 2.7l-1.2-1.7c.8-.2 1.6-.6 2.3-1-2.1 1-4.4 1-6.5 0 .7.4 1.5.8 2.3 1l-1.2 1.7c-2.1-.4-4.1-1.2-6.1-2.7C7.4 16.7 8.5 13.2 11 10Z" /><circle cx="12.8" cy="16.8" r="1.3" /><circle cx="19.2" cy="16.8" r="1.3" /></svg>
+            <span>DISCORD</span>
+          </a>
+          <i aria-hidden="true"></i>
+          <a href="https://github.com/airsnowz" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4a12 12 0 0 0-3.8 23.4v-2.8c-3 .7-3.7-1.3-3.7-1.3-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.5 1.2 3.1.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.4 10.4 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.7 1.1 2.9 0 4.1-2.5 5-5 5.3.4.4.8 1.1.8 2.2v4.7A12 12 0 0 0 16 4Z" /></svg>
+            <span>GITHUB</span>
+          </a>
+        </aside>
+
+        <div class="container hero-inner">
           <div class="hero-copy reveal">
-            <p class="eyebrow" data-tr="Kod • Tasarım • Dijital deneyimler" data-en="Code • Design • Digital experiences">
-              Kod • Tasarım • Dijital deneyimler
-            </p>
-            <h1 data-tr="Merhaba, ben Can." data-en="Hello, I'm Can.">Merhaba, ben Can.</h1>
+            <p class="eyebrow"><span aria-hidden="true">✦</span> <span data-tr="HEY! BEN CAN." data-en="HEY! I'M CAN.">HEY! BEN CAN.</span></p>
+            <h1>
+              <span class="solid-title">BOT DEVELOPER</span>
+              <span class="outline-title">DESIGNER</span>
+            </h1>
             <p
-              class="hero-lead"
-              data-tr="Fikirleri çalışan ürünlere ve güçlü görsellere dönüştürüyorum."
-              data-en="I turn ideas into working products and strong visuals."
+              class="hero-description"
+              data-tr="Kod, tasarım ve dijital deneyimler üretiyorum."
+              data-en="I create code, design, and digital experiences."
             >
-              Fikirleri çalışan ürünlere ve güçlü görsellere dönüştürüyorum.
+              Kod, tasarım ve dijital deneyimler üretiyorum.
             </p>
-
             <div class="hero-actions">
-              <a class="button button-primary" href="#projects">
+              <a class="button button-lime magnetic" href="#projects">
                 <span data-tr="Projeleri Gör" data-en="View Projects">Projeleri Gör</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" /></svg>
               </a>
-              <a class="button button-secondary" href="#contact">
+              <a class="button button-outline magnetic" href="#contact">
                 <span data-tr="İletişime Geç" data-en="Get in Touch">İletişime Geç</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" /></svg>
               </a>
-            </div>
-
-            <div class="availability">
-              <span class="availability-dot" aria-hidden="true"></span>
-              <span data-tr="Yeni projelere açığım" data-en="Available for new projects">Yeni projelere açığım</span>
             </div>
           </div>
 
-          <div class="hero-visual reveal" aria-label="Kod ve tasarım çalışma alanı illüstrasyonu">
-            <div class="visual-orbit" aria-hidden="true"></div>
-            <div class="code-window" aria-hidden="true">
-              <div class="window-dots"><span></span><span></span><span></span></div>
-              <div class="code-line"><b>01</b><span><i>const</i> idea = require(<em>'imagination'</em>)</span></div>
-              <div class="code-line"><b>02</b><span></span></div>
-              <div class="code-line"><b>03</b><span><i>function</i> build(experience) {</span></div>
-              <div class="code-line indent"><b>04</b><span><i>const</i> design = craft(experience)</span></div>
-              <div class="code-line indent"><b>05</b><span><i>const</i> code = develop(design)</span></div>
-              <div class="code-line indent"><b>06</b><span><i>return</i> ship(code)</span></div>
-              <div class="code-line"><b>07</b><span>}</span></div>
-              <div class="code-line"><b>08</b><span></span></div>
-              <div class="code-line"><b>09</b><span>build(<em>'meaningful'</em>)</span></div>
+          <div class="hero-visual reveal" aria-label="Kod ve istatistik arayüzü görseli">
+            <div class="code-console">
+              <div class="console-top"><span></span><span></span><span></span><b>bot.js</b></div>
+              <div class="console-code" aria-hidden="true">
+                <p><i>01</i><span><b>const</b> client = <em>new</em> Client({ intents: [] });</span></p>
+                <p><i>02</i><span></span></p>
+                <p><i>03</i><span>client.once(<u>"ready"</u>, () =&gt; {</span></p>
+                <p><i>04</i><span class="indent">console.log(<u>"AIRSNOWZ hazır."</u>);</span></p>
+                <p><i>05</i><span>});</span></p>
+                <p><i>06</i><span></span></p>
+                <p><i>07</i><span>client.on(<u>"interactionCreate"</u>, <em>async</em> (msg) =&gt; {</span></p>
+                <p><i>08</i><span class="indent"><b>if</b> (!msg.isCommand()) <b>return</b>;</span></p>
+                <p><i>09</i><span class="indent">await msg.reply(<u>"Aktif"</u>);</span></p>
+                <p><i>10</i><span>});</span></p>
+              </div>
             </div>
 
-            <div class="ui-sheet" aria-hidden="true">
-              <span class="ui-title"></span>
-              <div class="ui-row"><i></i><span></span></div>
-              <div class="ui-row short"><i></i><span></span></div>
-              <div class="ui-image"></div>
-              <svg class="ui-chart" viewBox="0 0 120 48"><path d="M4 39 25 28l18 5 19-22 18 16 16-10 20 6" /></svg>
+            <div class="metric-panel">
+              <div class="metric-row"><span>COMMANDS</span><b>128</b></div>
+              <div class="metric-row"><span>USERS</span><b>23.6K</b></div>
+              <div class="metric-row"><span>EVENTS</span><b>3.4K</b></div>
             </div>
 
-            <div class="monogram-tile" aria-hidden="true">
-              <svg viewBox="0 0 64 64"><path d="M32 6v52M9.5 19l45 26M9.5 45l45-26M32 6l-5 7M32 6l5 7M32 58l-5-7M32 58l5-7" /></svg>
+            <div class="status-card"><small>STATUS</small><strong><i></i> ONLINE</strong></div>
+            <div class="latency-card">
+              <small>LATENCY</small><strong>21ms</strong>
+              <svg viewBox="0 0 150 42" aria-hidden="true"><path d="M2 35 17 26l12 6 17-15 18 7 16-10 18 9 17-17 16 9 17-7" /></svg>
             </div>
+
+            <svg class="hero-snowflake" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5v54M8.5 18.5l47 27M8.5 45.5l47-27M32 5l-5 8M32 5l5 8M32 59l-5-8M32 59l5-8" /></svg>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#about" aria-label="Aşağı kaydır"><span></span><small>SCROLL</small></a>
+      </section>
+
+      <div class="marquee" aria-label="Kod, tasarım ve otomasyon">
+        <div class="marquee-track">
+          <span>KOD <i>•</i> TASARIM <i>•</i> OTOMASYON <i>•</i></span>
+          <span>KOD <i>•</i> TASARIM <i>•</i> OTOMASYON <i>•</i></span>
+          <span>KOD <i>•</i> TASARIM <i>•</i> OTOMASYON <i>•</i></span>
+          <span>KOD <i>•</i> TASARIM <i>•</i> OTOMASYON <i>•</i></span>
+        </div>
+      </div>
+
+      <section class="about section-block" id="about">
+        <div class="container about-grid">
+          <div class="about-title reveal">
+            <svg class="section-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5v54M8.5 18.5l47 27M8.5 45.5l47-27" /></svg>
+            <h2 data-tr="Fikirleri çalışan deneyimlere dönüştürüyorum." data-en="I turn ideas into working experiences.">
+              Fikirleri çalışan deneyimlere dönüştürüyorum.
+            </h2>
+          </div>
+
+          <div class="stats-grid reveal">
+            <article class="stat-card">
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 9h30v22H5zM10 14h8v5h-8zM22 14h8M22 19h8M10 25h20" /></svg>
+              <strong><span class="counter" data-target="3">0</span></strong>
+              <p data-tr="SEÇİLİ PROJE" data-en="SELECTED PROJECTS">SEÇİLİ PROJE</p>
+            </article>
+            <article class="stat-card">
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="m8 31 3-11L27 4l9 9-16 16-11 3-1-1ZM25 7l8 8M11 20l9 9" /></svg>
+              <strong><span class="counter" data-target="4">0</span></strong>
+              <p data-tr="TASARIM ÇALIŞMASI" data-en="DESIGN WORKS">TASARIM ÇALIŞMASI</p>
+            </article>
+            <article class="stat-card">
+              <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" /><path d="M5 20h30M20 5c5 5 7 10 7 15s-2 10-7 15c-5-5-7-10-7-15s2-10 7-15Z" /></svg>
+              <strong>TR / EN</strong>
+              <p data-tr="DENEYİM" data-en="EXPERIENCE">DENEYİM</p>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="projects section-pad" id="projects">
+      <section class="projects section-block" id="projects">
         <div class="container">
           <div class="section-heading reveal">
-            <h2 data-tr="Seçili Projeler" data-en="Selected Projects">Seçili Projeler</h2>
-            <div class="section-rule"><span></span>
-              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8v48M11 20l42 24M11 44l42-24" /></svg>
+            <div>
+              <p class="eyebrow"><span aria-hidden="true">✦</span> <span data-tr="PROJELER" data-en="PROJECTS">PROJELER</span></p>
+              <h2 data-tr="SEÇİLİ İŞLER" data-en="SELECTED WORK">SEÇİLİ İŞLER</h2>
             </div>
+            <p
+              class="section-intro"
+              data-tr="Toplulukları daha güvenli, düzenli ve ölçülebilir hâle getiren Discord sistemleri."
+              data-en="Discord systems that make communities safer, more organized, and measurable."
+            >
+              Toplulukları daha güvenli, düzenli ve ölçülebilir hâle getiren Discord sistemleri.
+            </p>
           </div>
 
           <div class="project-grid">
-            <article class="project-card reveal">
-              <svg class="project-icon" viewBox="0 0 48 48" aria-hidden="true">
-                <rect x="9" y="12" width="30" height="26" rx="6" /><path d="M24 5v7M5 22h4M39 22h4M5 30h4M39 30h4" /><circle cx="18" cy="24" r="2" /><circle cx="30" cy="24" r="2" /><path d="M18 32h12" />
-              </svg>
-              <h3 data-tr="Kayıt Botu" data-en="Registration Bot">Kayıt Botu</h3>
-              <p
-                data-tr="Sunucuya yeni katılan kullanıcıları karşılayan, kayıt ve rollerini yöneten Discord botu."
-                data-en="A Discord bot that welcomes new members and manages registration and roles."
-              >
-                Sunucuya yeni katılan kullanıcıları karşılayan, kayıt ve rollerini yöneten Discord botu.
-              </p>
-              <div class="card-footer">
-                <span class="tag">Discord.js</span>
-                <button class="round-arrow project-open" type="button" data-project="register" aria-label="Kayıt Botu detaylarını aç">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </button>
-              </div>
-            </article>
+            <button class="project-card reveal" type="button" data-project="register" data-aria-tr="Kayıt Botu detaylarını aç" data-aria-en="Open Registration Bot details" aria-label="Kayıt Botu detaylarını aç">
+              <span class="project-number">01</span>
+              <span class="project-media project-register">
+                <img src="assets/kayit.png" alt="Kayıt Botu arayüzü" loading="lazy" />
+                <span class="project-fallback" aria-hidden="true"><b>KAYIT SİSTEMİ</b><i></i><em>DISCORD.JS</em></span>
+              </span>
+              <span class="project-info">
+                <strong data-tr="Kayıt Botu" data-en="Registration Bot">Kayıt Botu</strong>
+                <small><i class="dot dot-violet"></i> DISCORD.JS</small>
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42 42 6M17 6h25v25" /></svg>
+              </span>
+            </button>
 
-            <article class="project-card reveal">
-              <svg class="project-icon" viewBox="0 0 48 48" aria-hidden="true">
-                <path d="M24 5 39 11v11c0 10-6.4 17-15 21-8.6-4-15-11-15-21V11L24 5Z" /><path d="m17 24 5 5 10-11" />
-              </svg>
-              <h3 data-tr="Guard Botu" data-en="Guard Bot">Guard Botu</h3>
-              <p
-                data-tr="Sunucuyu koruyan, otomatik moderasyon sağlayan ve olay kayıtları tutan güvenlik botu."
-                data-en="A security bot that protects servers, automates moderation, and keeps event logs."
-              >
-                Sunucuyu koruyan, otomatik moderasyon sağlayan ve olay kayıtları tutan güvenlik botu.
-              </p>
-              <div class="card-footer">
-                <span class="tag" data-tr="Güvenlik" data-en="Security">Güvenlik</span>
-                <button class="round-arrow project-open" type="button" data-project="guard" aria-label="Guard Botu detaylarını aç">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </button>
-              </div>
-            </article>
+            <button class="project-card reveal" type="button" data-project="guard" data-aria-tr="Guard Botu detaylarını aç" data-aria-en="Open Guard Bot details" aria-label="Guard Botu detaylarını aç">
+              <span class="project-number">02</span>
+              <span class="project-media project-guard">
+                <img src="assets/guard.png" alt="Guard Botu arayüzü" loading="lazy" />
+                <span class="project-fallback" aria-hidden="true"><b>GUARD</b><i class="shield"></i><em>SERVER SECURITY</em></span>
+              </span>
+              <span class="project-info">
+                <strong data-tr="Guard Botu" data-en="Guard Bot">Guard Botu</strong>
+                <small><i class="dot"></i> <span data-tr="GÜVENLİK" data-en="SECURITY">GÜVENLİK</span></small>
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42 42 6M17 6h25v25" /></svg>
+              </span>
+            </button>
 
-            <article class="project-card reveal">
-              <svg class="project-icon" viewBox="0 0 48 48" aria-hidden="true">
-                <path d="M7 41h34M11 41V26h7v15M21 41V15h7v26M31 41V8h7v33" />
-              </svg>
-              <h3 data-tr="Stat Botu" data-en="Stat Bot">Stat Botu</h3>
-              <p
-                data-tr="Kullanıcı istatistiklerini toplayan, sıralamalar sunan ve detaylı raporlar üreten bot."
-                data-en="A bot that collects user stats, presents leaderboards, and creates detailed reports."
-              >
-                Kullanıcı istatistiklerini toplayan, sıralamalar sunan ve detaylı raporlar üreten bot.
-              </p>
-              <div class="card-footer">
-                <span class="tag" data-tr="Veri & Analitik" data-en="Data & Analytics">Veri & Analitik</span>
-                <button class="round-arrow project-open" type="button" data-project="stat" aria-label="Stat Botu detaylarını aç">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </button>
-              </div>
-            </article>
+            <button class="project-card reveal" type="button" data-project="stat" data-aria-tr="Stat Botu detaylarını aç" data-aria-en="Open Stat Bot details" aria-label="Stat Botu detaylarını aç">
+              <span class="project-number">03</span>
+              <span class="project-media project-stat">
+                <img src="assets/stat.png" alt="Stat Botu arayüzü" loading="lazy" />
+                <span class="project-fallback" aria-hidden="true"><b>STATISTICS</b><i class="chart"></i><em>DATA & ANALYTICS</em></span>
+              </span>
+              <span class="project-info">
+                <strong data-tr="Stat Botu" data-en="Stat Bot">Stat Botu</strong>
+                <small><i class="dot dot-violet"></i> <span data-tr="VERİ & ANALİTİK" data-en="DATA & ANALYTICS">VERİ & ANALİTİK</span></small>
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42 42 6M17 6h25v25" /></svg>
+              </span>
+            </button>
           </div>
         </div>
       </section>
 
-      <section class="designs section-pad" id="designs">
+      <section class="designs section-block" id="designs">
         <div class="container">
-          <div class="section-heading reveal">
-            <h2 data-tr="Tasarım Çalışmaları" data-en="Design Work">Tasarım Çalışmaları</h2>
-            <div class="section-rule"><span></span>
-              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8v48M11 20l42 24M11 44l42-24" /></svg>
+          <div class="section-heading section-heading-inline reveal">
+            <div class="heading-with-mark">
+              <svg class="section-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5v54M8.5 18.5l47 27M8.5 45.5l47-27" /></svg>
+              <h2 data-tr="TASARIM ÇALIŞMALARI" data-en="DESIGN WORK">TASARIM ÇALIŞMALARI</h2>
             </div>
+            <svg class="heading-arrow" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42 42 6M17 6h25v25" /></svg>
           </div>
 
           <div class="design-grid">
-            <button class="design-card reveal" type="button" data-design="AGONY">
-              <span class="design-media design-dark">
+            <button class="design-card reveal" type="button" data-design="AGONY" aria-label="AGONY tasarımını büyüt">
+              <span class="design-media design-agony">
                 <img src="assets/agonybanner.png" alt="AGONY banner tasarımı" loading="lazy" />
-                <span class="fallback-art"><b>AGONY</b><i></i></span>
+                <span class="design-fallback" aria-hidden="true"><i></i><b>AGONY</b></span>
               </span>
-              <span class="design-caption">AGONY <i>↗</i></span>
+              <span class="design-name">AGONY</span>
+              <span class="design-index">01</span>
             </button>
-
-            <button class="design-card reveal" type="button" data-design="ANGELS">
-              <span class="design-media design-light">
+            <button class="design-card reveal" type="button" data-design="ANGELS" aria-label="ANGELS tasarımını büyüt">
+              <span class="design-media design-angels">
                 <img src="assets/angelsban.png" alt="ANGELS banner tasarımı" loading="lazy" />
-                <span class="fallback-art"><b>ANGELS</b><i class="wing"></i></span>
+                <span class="design-fallback" aria-hidden="true"><i></i><b>ANGELS</b></span>
               </span>
-              <span class="design-caption">ANGELS <i>↗</i></span>
+              <span class="design-name">ANGELS</span>
+              <span class="design-index">02</span>
             </button>
-
-            <button class="design-card reveal" type="button" data-design="AIRSNOWZ">
-              <span class="design-media design-brand">
+            <button class="design-card reveal" type="button" data-design="AIRSNOWZ" aria-label="AIRSNOWZ tasarımını büyüt">
+              <span class="design-media design-airsnowz">
                 <img src="assets/bannertome.png" alt="AIRSNOWZ banner tasarımı" loading="lazy" />
-                <span class="fallback-art">
-                  <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7v50M10 19l44 26M10 45l44-26" /></svg>
-                  <b>AIRSNOWZ</b>
+                <span class="design-fallback" aria-hidden="true">
+                  <svg viewBox="0 0 64 64"><path d="M32 5v54M8.5 18.5l47 27M8.5 45.5l47-27" /></svg><b>AIRSNOWZ</b>
                 </span>
               </span>
-              <span class="design-caption">AIRSNOWZ <i>↗</i></span>
+              <span class="design-name">AIRSNOWZ</span>
+              <span class="design-index">03</span>
             </button>
-
-            <button class="design-card reveal" type="button" data-design="STOA">
+            <button class="design-card reveal" type="button" data-design="STOA" aria-label="STOA tasarımını büyüt">
               <span class="design-media design-stoa">
                 <img src="assets/stoa.png" alt="STOA banner tasarımı" loading="lazy" />
-                <span class="fallback-art"><b>STOA</b><i class="columns"></i></span>
+                <span class="design-fallback" aria-hidden="true"><i></i><b>STOA</b></span>
               </span>
-              <span class="design-caption">STOA <i>↗</i></span>
+              <span class="design-name">STOA</span>
+              <span class="design-index">04</span>
             </button>
           </div>
         </div>
       </section>
 
-      <section class="about section-pad" id="about">
-        <div class="container">
-          <div class="section-heading reveal">
-            <h2 data-tr="Kısaca Ben" data-en="About Me">Kısaca Ben</h2>
-            <div class="section-rule"><span></span>
-              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8v48M11 20l42 24M11 44l42-24" /></svg>
-            </div>
+      <section class="contact section-block" id="contact">
+        <div class="flow-lines flow-lines-contact" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="container contact-grid">
+          <div class="contact-title reveal">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> <span data-tr="İLETİŞİM" data-en="CONTACT">İLETİŞİM</span></p>
+            <h2 data-tr="BİRLİKTE BİR ŞEY ÜRETELİM." data-en="LET'S BUILD SOMETHING TOGETHER.">BİRLİKTE BİR ŞEY ÜRETELİM.</h2>
           </div>
 
-          <div class="about-grid">
-            <div class="about-copy reveal">
-              <p
-                data-tr="Kod yazmayı ve tasarım yapmayı bir arada seviyorum. İyi bir dijital deneyimin; temiz kod, düşünülmüş arayüz ve güçlü bir fikirle ortaya çıktığına inanıyorum."
-                data-en="I enjoy combining code and design. I believe a good digital experience comes from clean code, thoughtful interfaces, and a strong idea."
-              >
-                Kod yazmayı ve tasarım yapmayı bir arada seviyorum. İyi bir dijital deneyimin; temiz kod, düşünülmüş arayüz ve güçlü bir fikirle ortaya çıktığına inanıyorum.
-              </p>
-              <p
-                data-tr="Discord botları geliştiriyor, arayüzler tasarlıyor ve markalar için görsel sistemler üretiyorum."
-                data-en="I build Discord bots, design interfaces, and create visual systems for brands."
-              >
-                Discord botları geliştiriyor, arayüzler tasarlıyor ve markalar için görsel sistemler üretiyorum.
-              </p>
-              <p
-                data-tr="Sade, işlevsel ve sürdürülebilir işler üretmek benim için her zaman öncelik."
-                data-en="Creating simple, functional, and sustainable work is always my priority."
-              >
-                Sade, işlevsel ve sürdürülebilir işler üretmek benim için her zaman öncelik.
-              </p>
-            </div>
-
-            <div class="skills-list reveal">
-              <article class="skill-row">
-                <svg viewBox="0 0 40 40" aria-hidden="true"><path d="m15 11-8 9 8 9M25 11l8 9-8 9M23 6l-6 28" /></svg>
-                <div>
-                  <h3 data-tr="Geliştirme" data-en="Development">Geliştirme</h3>
-                  <p data-tr="Node.js, Discord.js, veritabanı tasarımı ve API entegrasyonları." data-en="Node.js, Discord.js, database design, and API integrations.">
-                    Node.js, Discord.js, veritabanı tasarımı ve API entegrasyonları.
-                  </p>
-                </div>
-              </article>
-
-              <article class="skill-row">
-                <svg viewBox="0 0 40 40" aria-hidden="true"><path d="m9 29 3-9L27 5l8 8-15 15-9 3-2-2Z" /><path d="m24 8 8 8M12 20l8 8" /></svg>
-                <div>
-                  <h3 data-tr="Tasarım" data-en="Design">Tasarım</h3>
-                  <p data-tr="Arayüz tasarımı, görsel kimlik, tipografi ve kompozisyon." data-en="Interface design, visual identity, typography, and composition.">
-                    Arayüz tasarımı, görsel kimlik, tipografi ve kompozisyon.
-                  </p>
-                </div>
-              </article>
-
-              <article class="skill-row">
-                <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 34V21h6v13M17 34V8h6v26M27 34V15h6v19" /></svg>
-                <div>
-                  <h3 data-tr="Yaklaşım" data-en="Approach">Yaklaşım</h3>
-                  <p data-tr="Kullanıcıyı merkeze alan, ölçülebilir ve sürdürülebilir çözümler." data-en="User-centered, measurable, and sustainable solutions.">
-                    Kullanıcıyı merkeze alan, ölçülebilir ve sürdürülebilir çözümler.
-                  </p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact section-pad" id="contact">
-        <div class="container contact-panel reveal">
-          <div class="contact-copy">
-            <p class="eyebrow" data-tr="İletişim" data-en="Contact">İletişim</p>
-            <h2 data-tr="Birlikte bir şey üretelim." data-en="Let's build something together.">Birlikte bir şey üretelim.</h2>
-            <p
-              data-tr="Yeni projeler, iş birlikleri veya sadece bir fikir konuşmak için her zaman açığım. Bana ulaşmaktan çekinme."
-              data-en="I'm always open to new projects, collaborations, or simply talking through an idea. Feel free to reach out."
-            >
-              Yeni projeler, iş birlikleri veya sadece bir fikir konuşmak için her zaman açığım. Bana ulaşmaktan çekinme.
-            </p>
-            <a class="button button-primary" href="https://discord.gg/FxzBS76kcC" target="_blank" rel="noreferrer">
-              <span data-tr="İletişime Geç" data-en="Get in Touch">İletişime Geç</span>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          <div class="contact-links reveal">
+            <a class="contact-card magnetic" href="https://discord.gg/FxzBS76kcC" target="_blank" rel="noreferrer">
+              <span class="contact-icon">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 10c3-1.3 7-1.3 10 0 2.5 3.2 3.5 6.7 3.2 10.4-2 1.5-4 2.3-6.1 2.7l-1.2-1.7c.8-.2 1.6-.6 2.3-1-2.1 1-4.4 1-6.5 0 .7.4 1.5.8 2.3 1l-1.2 1.7c-2.1-.4-4.1-1.2-6.1-2.7C7.4 16.7 8.5 13.2 11 10Z" /><circle cx="12.8" cy="16.8" r="1.3" /><circle cx="19.2" cy="16.8" r="1.3" /></svg>
+              </span>
+              <strong>Discord</strong>
+              <svg class="contact-arrow" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42 42 6M17 6h25v25" /></svg>
             </a>
-          </div>
 
-          <div class="contact-links">
-            <a href="https://discord.gg/FxzBS76kcC" target="_blank" rel="noreferrer">
-              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 10c3-1.3 7-1.3 10 0 2.5 3.2 3.5 6.7 3.2 10.4-2 1.5-4 2.3-6.1 2.7l-1.2-1.7c.8-.2 1.6-.6 2.3-1-2.1 1-4.4 1-6.5 0 .7.4 1.5.8 2.3 1l-1.2 1.7c-2.1-.4-4.1-1.2-6.1-2.7C7.4 16.7 8.5 13.2 11 10Z" /><circle cx="12.8" cy="16.8" r="1.3" /><circle cx="19.2" cy="16.8" r="1.3" /></svg>
-              <span>Discord</span>
-              <b>↗</b>
-            </a>
-            <a href="https://github.com/airsnowz" target="_blank" rel="noreferrer">
-              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4a12 12 0 0 0-3.8 23.4v-2.8c-3 .7-3.7-1.3-3.7-1.3-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.5 1.2 3.1.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.4 10.4 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.7 1.1 2.9 0 4.1-2.5 5-5 5.3.4.4.8 1.1.8 2.2v4.7A12 12 0 0 0 16 4Z" /></svg>
-              <span>GitHub</span>
-              <b>↗</b>
+            <a class="contact-card magnetic" href="https://github.com/airsnowz" target="_blank" rel="noreferrer">
+              <span class="contact-icon">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4a12 12 0 0 0-3.8 23.4v-2.8c-3 .7-3.7-1.3-3.7-1.3-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.5 1.2 3.1.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.4 10.4 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.7 1.1 2.9 0 4.1-2.5 5-5 5.3.4.4.8 1.1.8 2.2v4.7A12 12 0 0 0 16 4Z" /></svg>
+              </span>
+              <strong>GitHub</strong>
+              <svg class="contact-arrow" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42 42 6M17 6h25v25" /></svg>
             </a>
           </div>
         </div>
@@ -333,17 +328,16 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <a class="brand footer-brand" href="#top">
-          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v52M9.5 19l45 26M9.5 45l45-26" /></svg>
-          <span>AIRSNOWZ</span>
+        <p>© <span id="year">2026</span> AIRSNOWZ</p>
+        <a class="footer-mark" href="#home" aria-label="Başa dön">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5v54M8.5 18.5l47 27M8.5 45.5l47-27" /></svg>
         </a>
-        <p>© <span id="year">2026</span> AIRSNOWZ. <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span></p>
-        <div class="footer-links">
-          <a href="https://discord.gg/FxzBS76kcC" target="_blank" rel="noreferrer">Discord</a>
-          <a href="https://github.com/airsnowz" target="_blank" rel="noreferrer">GitHub</a>
-        </div>
       </div>
     </footer>
+
+    <button class="back-to-top magnetic" type="button" aria-label="Başa dön">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7" /></svg>
+    </button>
 
     <dialog class="modal project-modal" id="project-modal" aria-labelledby="project-modal-title">
       <button class="modal-close" type="button" aria-label="Kapat">×</button>
