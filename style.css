@@ -447,7 +447,7 @@ p {
 .outline-title {
   display: block;
   white-space: nowrap;
-  font-size: clamp(5.4rem, 9.7vw, 10.2rem);
+  font-size: clamp(5.4rem, 8.4vw, 8.2rem);
   letter-spacing: -0.025em;
 }
 
